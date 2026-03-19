@@ -1,0 +1,5 @@
+@EndUserText.label: 'Flight Travel'
+define service Z21_Travel {
+  expose Z21_C_Travel;
+  expose Z21_C_TravelItem;
+}
